@@ -7,7 +7,7 @@ export const profile = {
     "I build and run the cloud infrastructure that teams ship to: AWS and Oracle Cloud, Kubernetes and Nomad, Terraform and Ansible, with monitoring that shows what's happening in production.",
   email: "ammarabdelhady8@gmail.com",
   github: "https://github.com/Ammar-Abdelhady-ai",
-  linkedin: "https://www.linkedin.com/in/ammar-abdelhady-ab1b121b3/",
+  linkedin: "https://www.linkedin.com/in/ammarabdelhady/",
   // Set to a public link to your CV (e.g. a Google Drive "anyone with the link" URL) to show the Resume button.
   resume: null,
 };
