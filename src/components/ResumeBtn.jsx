@@ -8,10 +8,10 @@ const ResumeBtn = () => {
       href={profile.resume}
       target="_blank"
       rel="noopener noreferrer"
-      className="mt-5 flex items-center gap-2 text-nowrap rounded-lg border border-indigo-600 bg-black px-5 py-3 font-bold text-white shadow-lg shadow-indigo-700 transition-all duration-300 hover:-translate-y-2 hover:shadow-xl hover:shadow-indigo-600"
+      className="inline-flex h-12 items-center justify-center gap-2 rounded-control border border-rule-2 bg-paper-2 px-5 font-medium text-ink transition-colors duration-150 hover:border-accent hover:text-accent"
     >
-      My Resume
-      <FaExternalLinkAlt className="text-sm" />
+      <span>Resume</span>
+      <FaExternalLinkAlt aria-hidden="true" className="text-[13px]" />
     </a>
   );
 };

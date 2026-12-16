@@ -1,18 +1,55 @@
+/* Hallmark · v2.0.0 · theme: console (deal: manual) · console: graphite · genre: modern-minimal · shape: left-aligned editorial · job: hire · signature: a live-looking "now" readout panel of current roles, clouds and certifications beside the portrait · waive: photo in colour (the owner's portrait, by request) · waive: 62 (React SPA, noscript fallback carries name and contact) */
+/* critique: one amber for actions, cool blue for dates and readings, hairline panels, no glow, no gradient, nothing invented */
+@import "./tokens.css";
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-* {
-  font-family: "Poppins";
+html {
   scroll-behavior: smooth;
 }
 
-::-webkit-scrollbar {
-  width: 15px;
+html,
+body {
+  overflow-x: clip;
 }
-::-webkit-scrollbar-track {
-  background: rgba(0, 0, 0, 0.9);
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink-2);
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.55;
 }
-::-webkit-scrollbar-thumb {
-  background: linear-gradient(to bottom, rgb(0, 62, 196), rgb(184, 0, 153));
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 3px;
+  transition: none;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  font-weight: 500;
+  letter-spacing: var(--tracking-display);
+  overflow-wrap: break-word;
+  min-width: 0;
 }
