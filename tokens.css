@@ -1,0 +1,66 @@
+:root {
+  /* Cyanotype palette */
+  --color-paper: oklch(35% 0.105 256);
+  --color-paper-2: oklch(31% 0.10 257);
+  --color-paper-3: oklch(26.5% 0.095 258);
+  --color-ink: oklch(97% 0.012 240);
+  --color-ink-2: oklch(90% 0.025 242);
+  --color-muted: oklch(80% 0.045 244);
+  --color-rule: oklch(93% 0.02 240 / 0.85);
+  --color-rule-2: oklch(93% 0.02 240 / 0.32);
+  --color-grid: oklch(97% 0.01 240 / 0.09);
+  --color-grid-2: oklch(97% 0.01 240 / 0.2);
+  --color-accent: oklch(97% 0.012 240);
+  --color-accent-ink: oklch(33% 0.105 256);
+  --color-focus: oklch(97% 0.012 240);
+
+  /* Typography */
+  --font-display: "Chakra Petch", ui-sans-serif, sans-serif;
+  --font-body: "IBM Plex Sans", ui-sans-serif, sans-serif;
+  --font-outlier: "IBM Plex Mono", ui-monospace, monospace;
+  --tracking-display: -0.012em;
+  --display-weight: 600;
+  --body-weight: 400;
+  --label-weight: 500;
+  --mono-weight: 500;
+
+  /* Type scale */
+  --text-xs: 0.875rem;
+  --text-sm: 0.9375rem;
+  --text-base: 1.0625rem;
+  --text-lg: 1.1875rem;
+  --text-h2: clamp(1.625rem, 2.8vw, 2.25rem);
+  --text-h1: clamp(2rem, 3.5vw, 2.875rem);
+
+  /* Surfaces and rules */
+  --radius-card: 0;
+  --radius-pill: 0;
+  --rule-hair: 1px;
+  --rule-heavy: 2px;
+  --shadow-card: none;
+
+  /* Blueprint geometry */
+  --container: 1200px;
+  --gutter: clamp(20px, 5vw, 48px);
+  --sheet-inset: 20px;
+  --tick: 14px;
+  --fig-inset: 5px;
+  --grid-minor: 24px;
+  --grid-major: 120px;
+  --control-height: 48px;
+
+  /* Spacing scale */
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 20px;
+  --space-lg: 32px;
+  --space-xl: 48px;
+  --space-2xl: 64px;
+  --space-3xl: 88px;
+
+  /* Motion */
+  --dur-short: 120ms;
+  --dur-long: 600ms;
+  --ease-out: cubic-bezier(.2, .7, .2, 1);
+}
